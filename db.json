@@ -1,182 +1,184 @@
-[
-  {
-    "id": 1001,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Vehiculo",
-    "valor1": 100.25,
-    "valor2": 7.41,
-    "valor3": 9.23
-  },
-  {
-    "id": 1001,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Vivenda",
-    "valor1": 9.35,
-    "valor2": 11.5,
-    "valor3": 13.25
-  },
-  {
-    "id": 1001,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Vivenda",
-    "valor1": 1500.38,
-    "valor2": 15.38,
-    "valor3": 15.38
-  },
-  {
-    "id": 1001,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 50001,
-    "valor2": 20,
-    "valor3": 32
-  },
-  {
-    "id": 1009,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 20001,
-    "valor2": 200,
-    "valor3": 321
-  },
-  {
-    "id": 1010,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 200000,
-    "valor2": 210,
-    "valor3": 331
-  },
-  {
-    "id": 1005,
-    "tipo": "CC",
-    "cc": "2",
-    "name": "Yvonne Suárez",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 15.75,
-    "valor2": 15.75,
-    "valor3": 15.75
-  },
-  {
-    "id": 1006,
-    "tipo": "CC",
-    "cc": "2",
-    "name": "Yvonne Suárez",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 35.15,
-    "valor2": 35.15,
-    "valor3": 35.15
-  },
-  {
-    "id": 1007,
-    "tipo": "CC",
-    "cc": "2",
-    "name": "Yvonne Suárez",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 22.65,
-    "valor2": 22.65,
-    "valor3": 22.65
-  },
-  {
-    "id": 1008,
-    "tipo": "CC",
-    "cc": "2",
-    "name": "Yvonne Suárez",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 45,
-    "valor2": 45,
-    "valor3": 45
-  },
-  {
-    "id": 1011,
-    "tipo": "CC",
-    "cc": "3",
-    "name": "Yvonne Suárez",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 145711.27,
-    "valor2": 17917.6,
-    "valor3": 1
-  },
-  {
-    "id": 1012,
-    "tipo": "CC",
-    "cc": "3",
-    "name": "Yvonne Suárez",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 30644,
-    "valor2": 6363.2,
-    "valor3": 1
-  },
-  {
-    "id": 1013,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Vehiculo",
-    "valor1": 100.25,
-    "valor2": 7.41,
-    "valor3": 9.23
-  },
-  {
-    "id": 1014,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Vivenda",
-    "valor1": 9.35,
-    "valor2": 11.5,
-    "valor3": 13.25
-  },
-  {
-    "id": 1015,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Vivenda",
-    "valor1": 1500.38,
-    "valor2": 15.38,
-    "valor3": 15.38
-  },
-  {
-    "id": 1016,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 50001,
-    "valor2": 20,
-    "valor3": 32
-  },
-  {
-    "id": 1017,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 20001,
-    "valor2": 200,
-    "valor3": 321
-  },
-  {
-    "id": 1018,
-    "tipo": "CC",
-    "cc": "1",
-    "name": "Leoamr Esparragoza",
-    "descripcion": "Credito Linea Blanca",
-    "valor1": 200000,
-    "valor2": 210,
-    "valor3": 331
-  }
-]
+{
+  "facturas":[
+    {
+      "id": 1001,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Vehiculo",
+      "valor1": 100.25,
+      "valor2": 7.41,
+      "valor3": 9.23
+    },
+    {
+      "id": 1001,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Vivenda",
+      "valor1": 9.35,
+      "valor2": 11.5,
+      "valor3": 13.25
+    },
+    {
+      "id": 1001,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Vivenda",
+      "valor1": 1500.38,
+      "valor2": 15.38,
+      "valor3": 15.38
+    },
+    {
+      "id": 1001,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 50001,
+      "valor2": 20,
+      "valor3": 32
+    },
+    {
+      "id": 1009,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 20001,
+      "valor2": 200,
+      "valor3": 321
+    },
+    {
+      "id": 1010,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 200000,
+      "valor2": 210,
+      "valor3": 331
+    },
+    {
+      "id": 1005,
+      "tipo": "CC",
+      "cc": "2",
+      "name": "Yvonne Suárez",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 15.75,
+      "valor2": 15.75,
+      "valor3": 15.75
+    },
+    {
+      "id": 1006,
+      "tipo": "CC",
+      "cc": "2",
+      "name": "Yvonne Suárez",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 35.15,
+      "valor2": 35.15,
+      "valor3": 35.15
+    },
+    {
+      "id": 1007,
+      "tipo": "CC",
+      "cc": "2",
+      "name": "Yvonne Suárez",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 22.65,
+      "valor2": 22.65,
+      "valor3": 22.65
+    },
+    {
+      "id": 1008,
+      "tipo": "CC",
+      "cc": "2",
+      "name": "Yvonne Suárez",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 45,
+      "valor2": 45,
+      "valor3": 45
+    },
+    {
+      "id": 1011,
+      "tipo": "CC",
+      "cc": "3",
+      "name": "Yvonne Suárez",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 145711.27,
+      "valor2": 17917.6,
+      "valor3": 1
+    },
+    {
+      "id": 1012,
+      "tipo": "CC",
+      "cc": "3",
+      "name": "Yvonne Suárez",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 30644,
+      "valor2": 6363.2,
+      "valor3": 1
+    },
+    {
+      "id": 1013,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Vehiculo",
+      "valor1": 100.25,
+      "valor2": 7.41,
+      "valor3": 9.23
+    },
+    {
+      "id": 1014,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Vivenda",
+      "valor1": 9.35,
+      "valor2": 11.5,
+      "valor3": 13.25
+    },
+    {
+      "id": 1015,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Vivenda",
+      "valor1": 1500.38,
+      "valor2": 15.38,
+      "valor3": 15.38
+    },
+    {
+      "id": 1016,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 50001,
+      "valor2": 20,
+      "valor3": 32
+    },
+    {
+      "id": 1017,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 20001,
+      "valor2": 200,
+      "valor3": 321
+    },
+    {
+      "id": 1018,
+      "tipo": "CC",
+      "cc": "1",
+      "name": "Leoamr Esparragoza",
+      "descripcion": "Credito Linea Blanca",
+      "valor1": 200000,
+      "valor2": 210,
+      "valor3": 331
+    }
+  ]
+}
